@@ -1,6 +1,7 @@
 # Frontend Mentor - Intro section with dropdown navigation
 
-![Design preview for the Intro section with dropdown navigation coding challenge](preview.jpg)
+<img width="1351" height="689" alt="image" src="https://github.com/user-attachments/assets/7e405618-a30a-43f0-a4fe-46883f3c7a58" />
+
 
 ## Welcome! 👋
 
