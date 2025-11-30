@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Intro section with dropdown navigation</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a href="#" class="logo">
+      <img src="images/logo.svg" alt="Logo snap">
+    </a>
+
+    <img src="images/icon-menu.svg" class="hamburguer-icon" alt="Icon menu">
+
+    <nav class="menu-list">
+      <div class="menu-back">
+        <div class="menu-front">
+          <img src="images/icon-close-menu.svg" alt="Icon close menu" class="close-icon">
+          <ul>
+            <li>
+              <button class="features-menu">
+                Features
+                <img src="images/icon-arrow-down.svg" alt="Icon arrow down" class="arrow-down-one">
+              </button>
+              <ul class="menu-submenu-list" id="features-submenu">
+                <li>
+                  <img src="images/icon-todo.svg" alt="todo icon">
+                  Todo List
+                </li>
+                <li>
+                  <img src="images/icon-calendar.svg" alt="calendar icon">
+                  Calendar
+                </li>
+                <li>
+                  <img src="images/icon-reminders.svg" alt="reminders icon">
+                  Reminders
+                </li>
+                <li>
+                  <img src="images/icon-planning.svg" alt="planning icon">
+                  Planning
+                </li>
+              </ul>
+            </li>
+            <li>
+              <button class="company-menu">
+                Company
+                <img src="images/icon-arrow-down.svg" alt="Icon arrow down" class="arrow-down-two">
+              </button>
+              <ul class="menu-submenu-list" id="company-submenu">
+                <li>History</li>
+                <li>Our Team</li>
+                <li>Blog</li>
+              </ul>
+            </li>
+            <li>Careers</li>
+            <li>About</li>
+          </ul>
+
+          <div class="nav-btns">
+            <button>Login</button>
+            <button class="btn-register">Register</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-container">
+        <h1>Make remote work</h1>
+        <p>Get your team in sync, no matter your location. Streamline processes, 
+            create team rituals, and watch productivity soar.
+        </p>
+        <button class="hero-cta">Learn more</button>
+        <div class="hero-company">
+          <img src="images/client-databiz.svg" alt="databiz logo">
+          <img src="images/client-audiophile.svg" alt="audiophile logo">
+          <img src="images/client-meet.svg" alt="meet logo">
+          <img src="images/client-maker.svg" alt="maker logo">
+        </div>
+      </div>
+      <picture>
+        <source
+          srcset="./images/image-hero-mobile.png"
+          media="(max-width: 768px)"
+        />
+        <source
+          srcset="./images/image-hero-desktop.png"
+          media="(min-width: 992px)"
+        />
+        <img src="images/image-hero-mobile.png" alt="image hero">
+      </picture>
+    </section>
+  </main>
+  
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="https://github.com/devsiders" target="_blank">Carlos Torres</a>.
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
